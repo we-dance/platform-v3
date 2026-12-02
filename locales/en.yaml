@@ -1,1 +1,182 @@
 Hello: Hi
+
+# pricing.vatNote is the only public VAT wording. Change it here to update every place the page shows it.
+pricing:
+  nav: Pricing
+  metaTitle: Pricing — WeDance
+  metaDescription: Upgrade when your events grow. A page, the city calendar, 5 AI flyers a month, and 3 upcoming events. No card needed.
+  vatNote: All prices incl. 19% VAT.
+  b2bInvoices: B2B invoices show the net amount.
+  eyebrow: Pricing
+  headline: Tell your dance story for free.
+  subhead: Upgrade when your events grow. A page, the city calendar, 5 AI flyers a month, and 3 upcoming events. No card needed.
+  startFree: Start free, no card needed
+  comingSoon: Coming soon
+  billingClosed: Paid plans aren't available to buy on this page yet.
+  roleLabel: Who the plans are for
+  billingLabel: Billing period
+  roleOrganizer: Organizer
+  roleVenue: Venue & Studio
+  roleArtist: Artist & Teacher
+  monthly: Monthly
+  yearly: Yearly
+  roleLineOrganizer: Plans that fit organizers are highlighted below. Organizer Pro is marked most popular.
+  roleLineVenue: Plans that fit venues, studios and schools are highlighted below.
+  roleLineArtist: Plans that fit teachers, DJs and artists are highlighted below.
+  billingMonthlyLead: Switch to yearly for two months free.
+  billingYearlyLead: "Yearly billing is two months free: Organizer Pro €190, Venue & Studio €390, Creator €90."
+  forLabel: For
+  jumpLabel: On this page
+  jumpPlans: Plans
+  jumpTicketing: Ticketing
+  jumpFounding: Founding organizers
+  jumpFaq: FAQ
+  plans:
+    free:
+      name: Free
+      badge: No card needed
+      price: €0
+      audience: Everyone.
+      b1: Your profile and a site on a WeDance subdomain
+      b2: Listing in discovery and the calendar
+      b3: 5 AI flyers a month (unused credits don't roll over)
+      b4: Event listing and RSVPs
+      b5: 3 upcoming published events
+    pro:
+      name: Organizer Pro
+      badge: Most popular
+      priceMonthly: €19
+      priceYearly: €190
+      perMonth: a month
+      perYear: a year
+      yearlyNote: 2 months free
+      audience: Organizers and promoters.
+      b1: 60 AI flyer credits a month, practically unlimited for most organizers. Unused credits don't roll over.
+      b2: Branded templates
+      b3: Promotion tools
+      b4: "Lower ticket fee: 2% + €0.50, capped at €5"
+      b5: Unlimited events
+    venue:
+      name: Venue & Studio
+      badge: Recommended
+      support: For venues, studios and schools.
+      priceMonthly: €39
+      priceYearly: €390
+      perMonth: a month
+      perYear: a year
+      yearlyNote: 2 months free
+      trial: 30-day free trial. A card is required. Cancel anytime.
+      audience: Venues, studios and schools.
+      b1: Multiple organizers
+      b2: Class schedules
+      b3: Own branding
+      b4: "Ticket fee: 2% + €0.50, capped at €5 — the same rate as Organizer Pro"
+    creator:
+      name: Creator
+      badge: Recommended
+      support: For teachers, DJs and artists.
+      priceMonthly: €9
+      priceYearly: €90
+      perMonth: a month
+      perYear: a year
+      yearlyNote: 2 months free
+      audience: Teachers, DJs and artists.
+      b1: 20 AI flyer credits a month (unused credits don't roll over)
+      b2: "Ticket fee: 3% + €0.70, capped at €5"
+  eventPass:
+    kicker: Event Pass
+    headline: Just one event? Event Pass €9, one time
+    body: "One event, €9, with the organizer tools you need to publish and promote it. Paid tickets use the standard fee: 3% + €0.70, capped at €5. The lower Pro ticket fee comes with a monthly or yearly Organizer Pro plan."
+    audience: For a single event.
+    price: €9
+    once: one time
+  ticketing:
+    heading: Ticketing
+    free: Free events cost nothing.
+    standard: "Free organizers, Creator, and Event Pass pay 3% + €0.70, capped at €5 per ticket."
+    pro: "Organizer Pro and Venue & Studio pay 2% + €0.50, capped at €5 per ticket."
+    qualify: The Pro rate saves you 1% of the ticket price and €0.20 per ticket, until a fee reaches the €5 cap. Covering the €19 monthly Organizer Pro plan depends on the ticket price. At €30, that is €1,140 in ticket sales. Other prices change the amount — see the examples.
+    howHeading: How the fee is set
+    how: The standard fee is 3% of the ticket price plus €0.70, then capped at €5. The Organizer Pro and Venue & Studio fee is 2% of the ticket price plus €0.50, then capped at €5.
+    examplesHeading: Worked examples
+    examplesIntro: Amounts in euros, rounded to the cent. The Free column is also the fee for Creator and Event Pass. The Organizer Pro column is also the fee for Venue & Studio.
+    exampleAHeading: Example A — a €15 ticket
+    exampleANote: The fee is the percentage plus the fixed amount, then capped at €5.
+    exampleAClose: "To cover €19 Organizer Pro: €19 ÷ €0.35 ≈ 54.29 tickets, or about €814 in ticket sales."
+    exampleBHeading: Example B — a €30 ticket
+    exampleBNote: The calculator starts at €30. Both fees are the percentage plus the fixed amount.
+    exampleBClose: "To cover €19 Organizer Pro: €19 ÷ €0.50 = 38 tickets. That is €1,140 in ticket sales exactly."
+    colStandard: Free, Creator, Event Pass
+    colPro: Organizer Pro, Venue & Studio
+    rowPercent15: 3% / 2% of €15
+    rowPercent30: 3% / 2% of €30
+    rowFixed: Fixed fee
+    rowCharged: Fee charged (percentage plus fixed, under the cap)
+    rowSaved: Saved with the Pro rate
+    a15pctS: €0.45
+    a15pctP: €0.30
+    a15fixS: €0.70
+    a15fixP: €0.50
+    a15feeS: €1.15
+    a15feeP: €0.80
+    a15saved: €0.35 per ticket
+    b30pctS: €0.90
+    b30pctP: €0.60
+    b30fixS: €0.70
+    b30fixP: €0.50
+    b30feeS: €1.60
+    b30feeP: €1.10
+    b30saved: €0.50 per ticket
+  calc:
+    heading: Fee calculator
+    inputLabel: Ticket price in euros
+    ticketPrice: Ticket price
+    freeEvent: Free event
+    feeStandard: Fee on Free, Creator and Event Pass
+    feePro: Fee on Organizer Pro and Venue & Studio
+    saved: Saved with the Pro rate
+    perTicket: "{amount} per ticket"
+    savedFree: Free events cost nothing
+    breakEven: Break-even
+    breakEvenExact: "{sales} in ticket sales ({tickets} tickets) covers the €19 monthly Organizer Pro plan."
+    breakEvenAbout: "About {sales} in ticket sales (about {tickets} tickets) covers the €19 monthly Organizer Pro plan."
+    noSaving: At this price both fees are €5, so the Pro rate does not lower the fee.
+    invalid: Enter a ticket price in euros.
+  founding:
+    heading: Founding organizers
+    body: The first 50 organizers who start Organizer Pro get Organizer Pro at €9 a month for the first 12 months. There is no deadline. After that, the price becomes the regular €19 a month. This offer is monthly only.
+    f1: For the first 50 organizers only.
+    f2: You count as signed up once you start an Organizer Pro subscription. There is no deadline.
+    f3: Organizer Pro at €9 a month for the first 12 months. There is no founding yearly price.
+    f4: After month 12, the price moves to the regular €19 a month.
+  trust:
+    heading: Good to know
+    cancelTitle: Cancel anytime
+    cancelBody: You can cancel a monthly plan anytime. It stays active until the end of the period you already paid for, with no refund for unused days. Yearly plans can be refunded within 14 days. After that, you can still cancel anytime and keep access until the end of the paid year; unused months aren't refunded. The free plan stays available.
+    vatTitle: Prices include VAT
+    cardTitle: No card for Free
+    cardBody: Start free without a card. A card is only needed if you upgrade, start a Venue & Studio trial, buy Event Pass, or take the founding offer.
+  faq:
+    heading: FAQ
+    q1: Can I use WeDance for free?
+    a1: Yes. Your profile and site, listing in discovery, the calendar, 5 AI flyers a month, and 3 upcoming published events stay free. No card is needed. Unused flyer credits don't roll over.
+    q2: When would I upgrade?
+    a2: When you want more than 5 flyers a month, more than 3 upcoming events, branded templates, promotion tools, a lower ticket fee, or a venue and studio workspace.
+    q3: How does the ticket fee work?
+    a3: "Free events cost nothing. Free organizers, Creator and Event Pass pay 3% + €0.70, capped at €5. Organizer Pro and Venue & Studio pay 2% + €0.50, capped at €5. On a typical €30 ticket that is €1.60 at the standard rate and €1.10 at the Pro rate."
+    q4: What if I only have one event?
+    a4: "Event Pass is €9, one time, for a single event, with the organizer tools you need to publish and promote it. Paid tickets use the standard fee: 3% + €0.70, capped at €5. The lower Pro ticket fee comes with a monthly or yearly Organizer Pro plan."
+    q5: What's the founding organizer offer?
+    a5: The first 50 organizers who start Organizer Pro get Organizer Pro at €9 a month for the first 12 months. There is no deadline. After month 12, the price becomes the regular €19 a month. There is no founding yearly price.
+    q6: Can I cancel anytime?
+    a6: Yes. You can cancel a monthly plan anytime. It stays active until the end of the period you already paid for, with no refund for unused days. Yearly plans can be refunded within 14 days. After that, you can still cancel anytime and keep access until the end of the paid year; unused months aren't refunded. You can keep using the free plan after you cancel.
+    q7: What happens if I cancel a yearly plan after the 14-day refund window?
+    a7: You can cancel anytime and keep access until the end of the paid year. Unused months aren't refunded.
+    q8: Do prices include VAT?
+    a8Lead: Yes.
+    q9: Do I need a card to start?
+    a9: No. Free starts without a card. A card is needed if you upgrade, start a Venue & Studio trial, buy Event Pass, or take the founding offer.
+    q10: What happens if I don't use all my flyer credits?
+    a10: Flyer credits reset every month and don't roll over. That applies to Free (5 a month), Organizer Pro (60 a month) and Creator (20 a month). If you hit the cap, you wait until next month. Top-up packs will come later.
+    q11: What's the difference between monthly and yearly billing?
+    a11: Yearly billing is two months free. Organizer Pro is €190 a year instead of €19 a month, Venue & Studio is €390 a year instead of €39 a month, and Creator is €90 a year instead of €9 a month. Yearly plans can be refunded within 14 days. After that, you can still cancel anytime and keep access until the end of the paid year; unused months aren't refunded.
